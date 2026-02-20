@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "password": "$2b$10$HqaK8H5vx6Nbe7D5XmVc6u01lRAkqoqiRBFENzI.H.7qUhUNcPtCa",
+    "role": "admin",
+    "policeStation": "Central Station",
+    "badgeNumber": "ADM001"
+  },
+  {
+    "id": "2",
+    "name": "Officer James",
+    "email": "officer@example.com",
+    "password": "$2b$10$HqaK8H5vx6Nbe7D5XmVc6u01lRAkqoqiRBFENzI.H.7qUhUNcPtCa",
+    "role": "officer",
+    "policeStation": "North Station",
+    "badgeNumber": "OFF002"
+  },
+  {
+    "id": "3",
+    "name": "Investigator Smith",
+    "email": "investigator@example.com",
+    "password": "$2b$10$HqaK8H5vx6Nbe7D5XmVc6u01lRAkqoqiRBFENzI.H.7qUhUNcPtCa",
+    "role": "investigator",
+    "policeStation": "South Station",
+    "badgeNumber": "INV003"
+  }
+] 
